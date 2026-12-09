@@ -15,7 +15,7 @@ PROYECTO PYTHON/
 │   ├── bank-additional.csv          # Dataset original con registros de llamadas y variables económicas
 │   ├── customer-details.xlsx        # Archivo Excel original con datos demográficos (hojas: 2012, 2013, 2014)
 │   ├── bank_customers_clean.csv     # Dataset final limpio y unificado generado tras el preprocesamiento
-│   └── INFORME ANALISIS EDA.pdf     # Informe explicativo detallado del proyecto y sus conclusiones
+│   └── Informe Explicativo EDA.pdf     # Informe explicativo detallado del proyecto y sus conclusiones
 ├── NOTEBOOKS/
 │   └── PROYECTO_BANCARIO.ipynb      # Jupyter Notebook con el código documentado, análisis y gráficos
 └── README.md                        # Documentación técnica del repositorio
